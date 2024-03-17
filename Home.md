@@ -1,7 +1,5 @@
 Welcome to the PlebTrolls wiki! This documentation should cover everything to ensure optimal usage of the product.
 
-# Before You Buy
-
 ### [Compatibility](wiki/Compatibility)
 Discover the prerequisites necessary for smooth operation of the plugin.
 
